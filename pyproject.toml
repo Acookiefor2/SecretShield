@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "secretshield"
+version = "1.0.0"
+description = "A production-grade CLI tool to scan for accidentally hardcoded secrets before committing to Git."
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [
+    {name = "Acookiefor2"}
+]
+keywords = ["security", "git", "secrets", "scanner", "cli"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+dependencies = [
+    "colorama>=0.4.6",
+]
+
+[project.scripts]
+secretshield = "secretshield.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/acookiefor2/secretshield"
